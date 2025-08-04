@@ -1,0 +1,34 @@
+retirer.html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Retirer - CryptoKing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💸 Retirer</h1>
+  </header>
+
+  <main>
+    <form id="withdrawForm">
+      <label>Adresse BEP20 pour retrait :</label>
+      <input type="text" placeholder="0x..." required>
+      
+      <label>Montant (USDT) :</label>
+      <input type="number" min="1" required>
+      
+      <button type="submit" class="btn">Valider le retrait</button>
+    </form>
+    <a href="index.html" class="btn">⬅ Retour</a>
+  </main>
+
+  <script>
+    document.getElementById("withdrawForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Votre demande de retrait a été soumise.");
+    });
+  </script>
+</body>
+</html>

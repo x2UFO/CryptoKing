@@ -1,0 +1,80 @@
+style.css
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #0b1a33;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #0e224c;
+  padding: 1.5em;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+main {
+  padding: 2em;
+}
+
+section {
+  background-color: #122b52;
+  padding: 1.5em;
+  margin: 1em auto;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(45deg, #8e44ad, #9b59b6);
+  color: white;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.wallet-address {
+  background-color: #1c325a;
+  padding: 12px;
+  border-radius: 8px;
+  word-break: break-word;
+  font-family: monospace;
+  margin: 1em auto;
+  max-width: 450px;
+}
+
+form input, form label {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 6px;
+  border: none;
+  background-color: #1f3b66;
+  color: #fff;
+}
+
+form input:focus {
+  outline: none;
+  box-shadow: 0 0 5px #9b59b6;
+}
+
+footer {
+  margin-top: 3em;
+  color: #ccc;
+}

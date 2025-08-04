@@ -1,0 +1,53 @@
+index.html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CryptoKing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    const user = localStorage.getItem('currentUser');
+    if (!user) {
+      window.location.href = 'login.html';
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>👑 CryptoKing</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Jalonnement</h2>
+      <ol>
+        <li>Investissez en USDT selon le montant désiré.</li>
+        <li>Sélectionnez durée et montant, puis cliquez sur « Miser ».</li>
+        <li>Recevez vos gains horaires avec retrait possible à tout moment.</li>
+      </ol>
+      <div class="wallet">
+        <p><strong>Portefeuille d'investissement :</strong> 0.00 USDT</p>
+        <p><strong>Total mise :</strong> 0.00 USDT</p>
+        <p><strong>Portefeuille de courtage :</strong> 0.00 USDT</p>
+      </div>
+      <div class="btn-group">
+        <a href="recharger.html" class="btn">Recharger</a>
+        <a href="retirer.html" class="btn">Retirer</a>
+        <button onclick="logout()" class="btn">Se déconnecter</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CryptoKing | cryptoking.io</p>
+  </footer>
+
+  <script>
+    function logout() {
+      localStorage.removeItem('currentUser');
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>
